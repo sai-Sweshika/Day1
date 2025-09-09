@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+    <link rel="stylesheet" href="css.css">
+</head>
+
+<body>
+    <form action="" id="form">
+        <h1>Forms</h1>
+        <div class="input">
+            <input type="text" name="email" placeholder="Email" required><br>
+            <input type="password" name="password" placeholder="Password" required><br>
+            <input type="textarea" name="Type here" placeholder="Type here"><br>
+        </div>
+        <div class="radio">
+            <input type="radio" name="gender" value="male" id="male">
+            <label for="male">Male</label><br>
+            <input type="radio" name="gender" value="Female">
+            <label for="male">Female</label><br>
+            <input type="radio" name="gender" value="Other" id="Other">
+            <label for="male">Other</label>
+        </div>
+        <label>
+            <input type="checkbox" name="checkbox" value="checkbox" required> Terms and Conditions
+        </label>
+        <button type="submit">Submit</button>
+    </form>
+    <div class="iframe">
+        <h1>IFrames</h1>
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d30443.899783223136!2d78.37001637779093!3d17.48422837217112!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb91b5be1f29c3%3A0xf5af71d23e422328!2sKukatpally%20Housing%20Board%20Colony%2C%20Kukatpally%2C%20Hyderabad%2C%20Telangana!5e0!3m2!1sen!2sin!4v1757400276751!5m2!1sen!2sin"
+            width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+    <div class="audio-video">
+        <h1>Audio and Video</h1>
+        <audio controls>
+            <source src="./rrrsong.mp3" type="audio/mpeg">
+        </audio>
+        <video width="320" height="240" controls>
+            <source src="./RRRvideo.mp4" type="video/mp4">
+        </video>
+
+    </div>
+
+    <div class="Positioning">
+        <h1> Positions</h1>
+
+        <div class="box1">Static</div>
+        <div class="box2">Relative</div>
+        <div class="box3">Absolute</div>
+        <div class="box4">Fixed</div>
+        <div class="box5">Sticky</div>
+        <p style="height: 300px; padding: 20px;">
+            Scroll down to see how <b>Fixed</b> and <b>Sticky</b> behave differently.
+            <br><br>
+            - Fixed box stays in the same place on the viewport.
+            - Sticky box scrolls with content until it hits the top, then it sticks.
+        </p>
+    </div>
+
+
+    <div class="Selectors">
+        <h1>Selectors</h1>
+        <p>This is ELEMENT Selector</p>
+        <p class="sai">This is CLASS Selector</p>
+        <p id="sonu">This is ID Selector</p>
+
+    </div>
+
+    <div class="background">
+        <h1>Z-index</h1>
+        <div class="form-overlay">
+            Kohli is widely regarded as one of the greatest limited overs batters of all time. He also holds the record
+            for scoring the most centuries in ODI cricket and stands second in the list of most international centuries
+            scored, and is highest run-scorer in the IPL.
+            Virat Kohli is called "King Kohli" because of his dominant and consistent performance, breaking many records
+            across different formats of cricket, especially his prowess as a "Chase Master" in limited-overs formats.
+            His exceptional skill, aggressive style, unmatched fitness, and ability to consistently win matches for his
+            team have led fans and opponents to bestow upon him the title of "King".
+            Virat Kohli's specialities include aggressive and versatile batting across all formats, particularly
+            renowned as a phenomenal chaser in limited-overs cricket, exceptional consistency and fitness, strong
+            leadership skills, a warrior's mindset, and an incredible ability to perform under pressure. He holds
+            numerous batting records, such as the most ODI centuries, and is known for his technical ability to read the
+            length of a ball and his powerful strokeplay.
+            Virat Kohli's current ICC ranking is #4 in Men's ODI Batting, with a rating of 736 points, as of August
+            2025. His highest ODI ranking was #1, achieved with a rating of 909 points
+        </div>
+    </div>
+    <div class="flex-gird">
+
+        <header>
+            <h1>My Responsive Website</h1>
+        </header>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Services</a>
+            <a href="#">Contact</a>
+        </nav>
+
+        <div class="container">
+            <div class="content">
+                <h2>Main Content</h2>
+                <p>This section adapts responsively. On desktop, it takes more space. On mobile, it stacks above the
+                    sidebar.</p>
+            </div>
+
+            <div class="sidebar">
+                <h2>Sidebar</h2>
+                <p>This is the sidebar content. On smaller screens, it appears below the main content.</p>
+            </div>
+        </div>
+
+        <footer>
+            <p>© 2025 My Website</p>
+        </footer>
+    </div>
+    <script src="js.js"></script>
+</body>
+
+</html>

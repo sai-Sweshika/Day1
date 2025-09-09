@@ -1,0 +1,261 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #c8f982;
+}
+
+.input {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 5px;
+    width: 100%;
+}
+
+form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+    height: auto;
+    gap: 20px;
+    background: plum;
+    padding: 30px 50px;
+    border-radius: 10px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+}
+
+.radio {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.iframe {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    background-color: aquamarine;
+}
+
+iframe {
+    width: 300px;
+    height: 300px;
+    border: 2px solid #000;
+    border-radius: 10px;
+}
+
+.audio-video {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    background-color: rgb(78, 114, 102);
+}
+
+.Positioning {
+    height: 500px;
+    width: 70vw;
+    margin: auto;
+    background-color: #48d0f9;
+    border: 2px solid black;
+    padding: 20px;
+    position: relative;
+}
+
+.Positioning h1 {
+    text-align: center;
+}
+
+.Positioning div {
+    height: 60px;
+    width: 100px;
+    background-color: rgb(235, 152, 221);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    border-radius: 8px;
+}
+
+.box1 {
+    position: static;
+    background: lightcoral;
+}
+
+.box2 {
+    position: relative;
+    top: 40px;
+    left: 30%;
+    background: lightgreen;
+}
+
+
+.box3 {
+    position: absolute;
+    top: 100px;
+    right: 50px;
+    background: gold;
+}
+
+
+.box4 {
+    position: fixed;
+    bottom: 20px;
+    left: 20%;
+    background: lightskyblue;
+}
+
+.box5 {
+    position: sticky;
+    top: 0;
+    background: violet;
+}
+.Selectors {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    background-color: rgb(48, 47, 46);
+    color: #fff;
+    padding: 20px;
+}
+
+.Selectors p {
+    font-size: 20px;
+    font-weight: 500;
+    padding: 5px 10px;
+    background-color: red;
+    border-radius: 5px;
+}
+
+.Selectors .sai {
+    background-color: blue;
+    color: #fff;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+#sonu {
+    background-color: green;
+    color: #fff;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+.background {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background: url('./virat.jpg') no-repeat center center/cover;
+}
+
+.form-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(96, 77, 77, 0.4);
+    color: #fff;
+    padding: 20px;
+    width: 500px;
+    height: 500px;
+    justify-content: center;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(103, 99, 99, 0.3);
+    z-index: 2;
+}
+
+.background h1 {
+
+    color: #fff;
+    font-size: 36px;
+    z-index: 3;
+}
+
+.flex-gird {
+    height: 50vh;
+    width: 50vw;
+    align-items: center;
+    justify-content: center;
+
+}
+
+header {
+    background: #333;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    background: #444;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    padding: 15px 20px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    background: #666;
+}
+
+.container {
+    height: 100%;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.content {
+    background: #f4f4f4;
+    padding: 20px;
+}
+
+.sidebar {
+    background: #ddd;
+    padding: 20px;
+}
+
+
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+@media (max-width: 768px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        flex-direction: column;
+
+        align-items: center;
+    }
+}
